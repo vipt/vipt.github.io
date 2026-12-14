@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="iPhone・iPad・Macでのページのめくり方、色付き付箋の使い方、PDFの共有方法をご案内します。">
+  <meta name="description" content="PageSwishでPDF、電子書籍、マンガ、画像、Office文書などを開く方法や、ページのめくり方、共有・削除の手順、ファイルを開けないときの対処法をご案内します。">
   <title>サポート · PageSwish</title>
   <link rel="canonical" href="https://vipt.github.io/pageswish-pdf/ja/">
   <link rel="alternate" hreflang="en" href="https://vipt.github.io/pageswish-pdf/">
@@ -23,39 +23,113 @@
   <div class="intro">
     <span class="eyebrow">iPhone · iPad · Mac</span>
     <h1>サポート</h1>
-    <p>iPhone・iPad・Macでのページのめくり方、色付き付箋の使い方、PDFの共有方法をご案内します。</p>
+    <p>PDFや電子書籍、マンガ、仕事の資料を読むには、本棚の<strong>「本を追加」（＋）</strong>からファイルを選びます。Macでは⌘Oを押すか、ファイルをウインドウにドラッグしても開けます。</p>
+    <nav aria-label="サポートの目次">
+      <a href="#formats">対応形式</a>
+      <a href="#reading">読み方</a>
+      <a href="#troubleshooting">困ったとき</a>
+      <a href="#sharing">共有と削除</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
   </div>
-  <section class="contact">
-    <h2>お問い合わせ</h2>
-    <p>お困りの内容と、端末名、OSとアプリのバージョンをお知らせください。アプリのバージョンは本棚右上の ⓘ で確認できます。パスワードや機密文書、調査に不要な個人情報は送らないでください。</p>
-    <a href="mailto:motoki1978@gmail.com?subject=PageSwish">motoki1978@gmail.com</a>
-  </section>
-  <section>
-    <h2>よくある質問</h2>
+  <section id="formats">
+    <h2>対応ファイルと取り込み方</h2>
     <details>
-      <summary>PDFを開くには？</summary>
-      <p>本棚の「PDFを追加」からファイルを選んでください。Macでは⌘Oで選ぶか、ウインドウにPDFをドラッグしても開けます。最初の図解は、本棚右上の ⓘ から「はじめての操作ガイド」を選ぶと見返せます。</p>
+      <summary>PDF、電子書籍、スキャン文書</summary>
+      <p>PDF、EPUB、青空文庫形式（TXT・ZIP）、FB2、MOBI、AZW3、XPS、OXPS、DjVuを開けます。電子書籍はDRM（コピー保護）のないファイルに対応しています。</p>
+      <p>青空文庫形式のZIPは展開せずに選べます。青空文庫の注記やルビを含むTXTが1つ入っていれば、初回は縦書き・右開きで表示します。</p>
     </details>
     <details>
-      <summary>パラパラめくったり、狙ったページで止めたりするには？</summary>
-      <p>左右どちらかのページの端を長押しします。上に動かすと速く、下に動かすとゆっくりめくれます。離すと止まります。細かく探すには、画面下の目盛りを左右に動かし、押したまま上にずらしてみてください。</p>
+      <summary>Office文書、表計算、スライド</summary>
+      <p><strong>Microsoft Office</strong>　Word（DOC・DOCX）、Excel（XLS・XLSX）、PowerPoint（PPT・PPTX）</p>
+      <p><strong>OpenDocument</strong>　文書（ODT）、表計算（ODS）、プレゼンテーション（ODP）</p>
+      <p><strong>iWork</strong>　Pages、Numbers、Keynote</p>
+      <p>作成元のアプリがなくても閲覧できます。ファイルの編集や数式の再計算はできません。</p>
+    </details>
+    <details>
+      <summary>テキスト、Markdown、HTML、CSV</summary>
+      <p>TXT、LOG、Markdown（.md・.markdown）、HTML（.html・.htm）、CSV、TSV、RTF、RTFDに対応しています。</p>
+      <p>HTMLは端末に保存したファイルを選んでください。CSVやTSVの大きな表は複数ページに分かれます。「…」の「目次」から読みたいセル範囲に移動できます。</p>
+    </details>
+    <details>
+      <summary>画像、マンガの圧縮ファイル、画像フォルダ</summary>
+      <p>JPEG、PNG、HEIC、HEIF、WebP、TIFF、GIF、BMP、AVIFに対応しています。画像が入ったZIP、CBZ、CBR、CB7は展開せずに開けます。</p>
+      <p>複数の画像か、画像の入ったフォルダを1つ選ぶと、<strong>1冊のCBZ</strong>としてアプリ内に保存します。サブフォルダ内の画像も対象です。画像は「1.jpg、2.jpg、10.jpg」のように、名前に含まれる数字の順に並びます。元の画像は変わりません。</p>
+      <p>画像以外のファイルやフォルダは1つずつ選んでください。</p>
+    </details>
+  </section>
+  <section id="reading">
+    <h2>ページのめくり方と探し方</h2>
+    <details>
+      <summary>パラパラめくって、狙ったページで止めるには？</summary>
+      <p>ページの左右どちらかの端をタップまたはクリックすると、拡大したままでも1枚ずつめくれます。長押しすると連続でめくれ、上に動かすと速く、下に動かすとゆっくりになります。離すと止まります。</p>
+      <p>細かく探すには、画面下の目盛りを左右にドラッグします。押したまま上にずらすほど、同じ距離で移動するページ数が少なくなります。</p>
+    </details>
+    <details>
+      <summary>文字を大きくしたり、縦書きや右開きにしたりするには？</summary>
+      <p>文字の大きさに合わせて行が折り返されるEPUBやテキストでは、「…」の「文字サイズ」で大きさを選べます。PDFや画像など、この項目がない本ではページを拡大してください。</p>
+      <p>青空文庫形式やTXTなどでは「…」の「縦書き」で文字の向きを変えられます。マンガを右から左に読むときは「右開き」を選びます。</p>
+    </details>
+    <details>
+      <summary>章や本文を探すには？</summary>
+      <p>「…」から「目次」を開くと、章や見出し、シート、スライドなどを選べます。表示される項目はファイルの内容によって異なります。</p>
+      <p>言葉を探すには「全文検索」（⌘F）を選びます。画像だけのマンガや文字情報のないスキャンは検索できません。</p>
+    </details>
+    <details>
+      <summary>読みかけのページに戻るには？</summary>
+      <p>一時的に別のページを見るときは、指のマークを押さえたまま別の指でめくります。押さえた指を離すと元に戻ります。片手で読むときは、マークを一度タップして、もう一度タップすると戻れます。MacではOptionキーを押したままめくり、離して戻ります。</p>
+      <p>後で読み返すページには、ページ上端の「＋」から色付き付箋を貼れます。「…」の「付箋一覧」から、付箋を貼ったページに移動できます。</p>
     </details>
     <details>
       <summary>全画面表示から操作ボタンを戻すには？</summary>
-      <p>iPhoneとiPadでは画面中央をタップしてください。Macではポインタを画面上端に移すとツールバーが現れます。Escキーで元の表示に戻ります。</p>
+      <p>iPhoneとiPadでは画面中央をタップしてください。Macではポインタを画面上端に移すとツールバーが現れます。Escキーで全画面表示を終了できます。</p>
+      <p>操作の図解は、本棚の ⓘ から「はじめての操作ガイド」を選ぶと見返せます。</p>
+    </details>
+  </section>
+  <section id="troubleshooting">
+    <h2>困ったとき</h2>
+    <details>
+      <summary>ファイルが開けません</summary>
+      <p>まず、ファイルを端末にダウンロードし、1つだけ選んでみてください。パスワード付きPDFは開くたびにパスワードの入力が必要です。</p>
+      <p>DRM付きの電子書籍、暗号化されたOffice文書、暗号化・分割された圧縮ファイルには対応していません。ZIPなどを開けないときは、中の画像が対応形式か確認してください。容量が大きい場合は、画像を小さくするか、数冊に分けてお試しください。</p>
     </details>
     <details>
-      <summary>本棚のPDFが開けないときは？</summary>
-      <p>Macでは元のPDFを参照します。ファイルが利用できる状態か確認し、⌘Oで選び直してください。iPhoneとiPadでは取り込んだときのコピーを読みます。新しい版を読みたいときは、もう一度追加してください。パスワードは保存しないため、開くたびに入力してください。</p>
+      <summary>本棚の本が開けない、または更新されません</summary>
+      <p><strong>Mac</strong>では、単独で開いたファイルを元の場所から読みます。ファイルを移動した場合や、外付けドライブを外した場合は、ファイルにアクセスできる状態にして⌘Oで選び直してください。</p>
+      <p><strong>iPhone・iPad</strong>では、取り込んだときのコピーを読みます。元のファイルを更新したら、もう一度追加してください。画像やフォルダから作った本は、Macでも再度追加が必要です。</p>
     </details>
     <details>
-      <summary>PDFを共有すると、色付き付箋も相手に届きますか？</summary>
-      <p>「…」またはMacの「ファイル」から「PDFを共有」を選ぶと、元のPDFのコピーを共有できます。元のPDFに含まれていた注釈は残ります。PageSwishの色付き付箋や、アプリで別に保存したメモと書き込みは共有されません。</p>
+      <summary>文書のレイアウトが原本と違います</summary>
+      <p>文書やスライドは、フォントや複雑な図表の配置が原本と異なる場合があります。レイアウトを保ちたい場合は、作成元のアプリでPDFに書き出してから開いてください。</p>
     </details>
     <details>
-      <summary>本棚から本を外すと、付箋も消えますか？</summary>
-      <p>付箋と読書位置は端末に残り、同じ内容のPDFを再度開くと表示されます。付箋を削除するには、ページ上端の色付きマークから「付箋をはがす」を選びます。本の横の「…」から「本棚から外す」を選ぶと、iPhoneとiPadではアプリ内のPDFのコピーを削除します。どの端末でも元のファイルは残ります。</p>
+      <summary>テキストやCSVの文字が化けます</summary>
+      <p>文字コードをUTF-8にしてファイルを保存し直し、本棚からもう一度追加してください。</p>
     </details>
+    <details>
+      <summary>MarkdownやHTMLの画像が表示されません</summary>
+      <p>画像を文書と同じフォルダかその下に置き、文書内で指定した画像の相対パスを確認してから、文書をもう一度追加してください。外部サイトの画像は読み込みません。</p>
+    </details>
+  </section>
+  <section id="sharing">
+    <h2>共有と削除</h2>
+    <details>
+      <summary>ファイルを共有・書き出しするには？</summary>
+      <p>「…」から「ファイルを共有」を選びます。PDFでは「PDFを共有」と表示されます。Macでは「ファイル」メニューから共有するか、「ファイルを書き出す」または「PDFを書き出す」でコピーを保存できます。</p>
+      <p><strong>共有されるのはファイル全体です。</strong>元のPDFの注釈、非表示のシート、発表者ノートも含まれます。圧縮ファイルは、アプリで表示できない中身もそのまま送られます。画像から作った本はCBZで共有され、画像に撮影場所などの情報が残る場合があります。送信前に内容をご確認ください。</p>
+      <p>PageSwishが別に保存した付箋、メモ、手書き、読書位置は含まれません。MarkdownやHTMLが参照する別ファイルの画像も添付されません。</p>
+    </details>
+    <details>
+      <summary>本棚から外すと、元のファイルや付箋も消えますか？</summary>
+      <p>元のファイルや画像は残ります。本の横の「…」から「本棚から外す」を選ぶと、本棚の登録と、アプリ内に取り込んだコピーや画像から作成したCBZが削除されます。</p>
+      <p>読書位置と付箋は端末に残り、同じ内容の本を再び開くと使えます。付箋を削除するには、ページ上端の色付きマークから「付箋をはがす」を選んでください。付箋に保存したメモも削除されます。</p>
+    </details>
+  </section>
+  <section class="contact" id="contact">
+    <h2>お問い合わせ</h2>
+    <p>ファイルの種類（EPUB、XLSX、CBZなど）、問題が起きた操作、表示されたエラー、端末名、OSとアプリのバージョンをお知らせください。アプリのバージョンは本棚の ⓘ で確認できます。</p>
+    <p>ファイルの添付は不要です。パスワード、機密情報、調査に不要な個人情報は送らないでください。</p>
+    <a href="mailto:motoki1978@gmail.com?subject=PageSwish">motoki1978@gmail.com</a>
   </section>
 </main>
 <footer>
