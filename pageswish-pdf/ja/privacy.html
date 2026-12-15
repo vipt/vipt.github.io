@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="SnipFlip は、PDF、電子書籍、オフィス文書、画像、圧縮ファイルなどを端末内で処理します。ファイルの内容、検索語、読書履歴、付箋や書き込みを開発者に自動送信することはありません。">
+  <meta name="description" content="SnipFlip が端末内で処理する文書や読書データと、iPhone・iPad版が Google の Firebase に送信する利用状況やクラッシュ情報について説明します。">
   <title>プライバシーポリシー · SnipFlip</title>
   <link rel="canonical" href="https://vipt.github.io/pageswish-pdf/ja/privacy.html">
   <link rel="alternate" hreflang="en" href="https://vipt.github.io/pageswish-pdf/privacy.html">
@@ -21,16 +21,24 @@
 </header>
 <main>
   <div class="intro">
-    <span class="eyebrow">最終更新日 2026年12月14日</span>
+    <span class="eyebrow">最終更新日 2026年12月16日</span>
     <h1>プライバシーポリシー</h1>
-    <p>SnipFlip は、PDF、電子書籍、オフィス文書、画像、圧縮ファイルなどを端末内で処理します。ファイルの内容、検索語、読書履歴、付箋や書き込みを開発者に自動送信することはありません。</p>
+    <p>SnipFlip はファイルを端末内で処理します。iPhone・iPad版では、アプリの改善と不具合の調査のため、<a href="#firebase">利用状況とクラッシュ情報</a>を Google の Firebase に自動送信します。</p>
   </div>
   <article>
     <section>
       <h2>端末内で扱う情報</h2>
       <p>この方針は、SnipFlip で開くすべてのファイルに適用されます。PDFのほか、電子書籍（EPUB、青空文庫形式、FB2、MOBI、AZW3）、テキスト、Markdown、HTML、CSV、Office・OpenDocument・iWorkの文書、XPS・OXPS・DjVu、画像、ZIP・CBZ・CBR・CB7などが対象です。</p>
-      <p>アカウント登録は不要です。広告の表示、利用者の追跡、外部の分析ツールによる利用状況の収集は行いません。開発者が利用統計を収集したり、利用者の情報を販売したりすることもありません。</p>
+      <p>アカウント登録は不要です。広告の表示や広告目的の追跡は行いません。開発者が利用者の情報を販売することもありません。</p>
       <p>続きから読めるよう、本のタイトル、ファイルの内容から作成した識別情報、読書位置、表示設定、色付き付箋を端末内に保存します。以前のバージョンで保存したメモや手書きも、元のファイルとは別に端末内に残ります。PDFのパスワードはファイルを開くときにだけ使い、保存しません。</p>
+    </section>
+    <section id="firebase">
+      <h2>iPhone・iPadでの利用状況の分析とクラッシュ報告</h2>
+      <p>Firebase を使うのは iPhone・iPad版のアプリ本体だけです。Mac版と共有拡張では使いません。</p>
+      <p><strong>Firebase Analytics</strong> は、アプリの起動、画面の表示、利用時間などを、インストールごとに割り当てた識別子とともに記録します。Google は、IPアドレスの一部を伏せた情報からおおよその地域を推定します。端末の位置情報サービスは使いません。</p>
+      <p><strong>Firebase Crashlytics</strong> は、クラッシュ時にアプリが実行していた処理や直前に表示した画面、端末の機種、OSとアプリのバージョン、インストール識別子などを記録します。</p>
+      <p>SnipFlip は、ファイル名や文書の内容、検索語、どの本をどこまで読んだかという記録、付箋や書き込みを、分析データや診断ログに追加しません。Analytics では広告ID（IDFA）とベンダーID（IDFV）を収集せず、広告のパーソナライズも無効にしています。</p>
+      <p>詳しくは、Google の<a href="https://support.google.com/analytics/answer/10285841?hl=ja">アナリティクスのデータ収集に関する説明</a>と<a href="https://firebase.google.com/support/privacy?hl=ja">Firebase のプライバシーとセキュリティ</a>をご覧ください。</p>
     </section>
     <section>
       <h2>ファイルの取り込みと保存</h2>
