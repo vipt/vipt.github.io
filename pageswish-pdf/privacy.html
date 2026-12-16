@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Learn how SnipFlip handles documents and reading data on your device and what usage data and crash reports the iPhone and iPad app sends to Google’s Firebase services.">
+  <meta name="description" content="Learn how SnipFlip stores files and reading data, how to choose iCloud sync, usage analytics and crash reporting, and how to delete data.">
   <title>Privacy Policy · SnipFlip</title>
   <link rel="canonical" href="https://vipt.github.io/pageswish-pdf/privacy.html">
   <link rel="alternate" hreflang="en" href="https://vipt.github.io/pageswish-pdf/privacy.html">
@@ -23,22 +23,35 @@
   <div class="intro">
     <span class="eyebrow">Last updated December 16, 2026</span>
     <h1>Privacy Policy</h1>
-    <p>SnipFlip processes files on your device. On iPhone and iPad, the app automatically sends <a href="#firebase">usage data and crash reports</a> to Google’s Firebase services to help us improve the app and diagnose problems.</p>
+    <p>SnipFlip processes documents on your device. <a href="#icloud">iCloud sync</a> and the iPhone and iPad options for <a href="#firebase">usage analytics and crash reporting</a> are all off by default. Reading works with all three off.</p>
   </div>
   <article>
     <section>
-      <h2>What stays on your device</h2>
+      <h2>Data stored on your device</h2>
       <p>This policy covers every file you open in SnipFlip. Examples include PDFs, ebooks (EPUB, Aozora Bunko, FB2, MOBI and AZW3), text, Markdown, HTML, CSV, Office, OpenDocument and iWork files, XPS, OXPS, DjVu, images and archives such as ZIP, CBZ, CBR and CB7.</p>
       <p>You can use SnipFlip without an account. The app does not show ads or track you for advertising. The developer does not sell your data.</p>
-      <p>To help you resume reading, the app stores book titles, identifiers derived from file contents, reading positions, display settings and colored tabs on your device. Notes and handwriting saved in earlier versions also stay on your device, separate from the original files. SnipFlip uses PDF passwords only to open files and does not save them.</p>
+      <p>The app stores book titles, identifiers derived from file contents, reading positions, display settings, tabs, notes, handwriting and the text, position and color of highlights on your device, separately from the original files. SnipFlip uses PDF passwords only to open files and does not save them.</p>
+    </section>
+    <section id="icloud">
+      <h2>Optional iCloud sync</h2>
+      <p>iCloud sync and book file sync are both off by default. Open ⓘ in the library and choose iCloud Sync on each device. When you turn on sync, SnipFlip stores the selected items in your private iCloud database and syncs them across devices using the same Apple Account.</p>
+      <p>When you enable sync, the preselected categories are reading positions and display settings, tabs and notes, handwriting and markup, and cutouts and notebooks. You can change each selection. Sync uses book and item identifiers and modification times.</p>
+      <p><strong>Selected items may include excerpts even when book file sync is off.</strong> Markup includes the text you highlight, its position and color. Cutouts and notebooks include images, source titles and pages, scrapbook names, notes, layouts and handwriting.</p>
+      <p>Turning on “PDFs and book files” separately includes every book in your library, its title, the entire file and any companion images that SnipFlip imports. SnipFlip does not send PDF passwords or Mac file access bookmarks. The developer cannot read your private iCloud database.</p>
+      <p>Turning off sync keeps data on your device and in iCloud. Removing a book from your library leaves its copies in iCloud and on other devices. Deleting synced tabs, notes, markup, cutouts or notebooks also removes them from devices syncing those items. Item identifiers and modification times may remain to propagate deletions.</p>
+      <p>To remove your app data from iCloud, first turn off sync on all devices to prevent new uploads. Look for SnipFlip in your Apple Account’s <a href="https://support.apple.com/en-us/108922">iCloud storage settings</a>. If a delete option is available, check which data it will remove before confirming. You cannot delete individual iCloud copies from the bookshelf.</p>
     </section>
     <section id="firebase">
       <h2>Usage analytics and crash reports on iPhone and iPad</h2>
-      <p>Only the main SnipFlip app on iPhone and iPad uses Firebase. The Mac app and the share extension do not use it.</p>
-      <p><strong>Firebase Analytics</strong> records app launches, screen views and time spent in the app along with an identifier assigned to each installation. Google estimates your general location from a masked IP address. Analytics does not use Location Services.</p>
-      <p><strong>Firebase Crashlytics</strong> records what the app was doing when it crashed, which screens appeared shortly beforehand, the device model, OS and app versions, and installation identifiers.</p>
+      <p>In the library on iPhone or iPad, open <strong>ⓘ → Privacy Policy</strong>. Choose “Share usage data” and “Share crash reports” separately on each device. When both are off at launch, SnipFlip does not start Google’s Firebase services. The Mac app and share extension do not use Firebase.</p>
+      <p><strong>Share usage data.</strong> To help us improve features, Google’s Firebase Analytics receives app launches, screen views, time spent in the app, device type, OS and app versions and an identifier for the app installation. Google estimates your general location from your IP address. Analytics does not use Location Services.</p>
+      <p>Our <a href="https://support.google.com/analytics/answer/1011397?hl=en">data sharing settings</a> also allow Google to use analytics data to improve its products, produce aggregate insights and models, provide technical support and recommend improvements. Google Analytics <a href="https://support.google.com/analytics/answer/7667196?hl=en">retains</a> event data for two months and user data for 14 months. New activity restarts the user data retention period. These limits do not apply to standard aggregate reports.</p>
+      <p><strong>Share crash reports.</strong> To help diagnose problems, Google’s Firebase Crashlytics receives stack traces, device model, OS and app versions and installation identifiers the next time you open the app. If you also share usage data, reports may include recent screen views. Google retains stack traces and associated identifiers for 90 days before starting the deletion process.</p>
+      <p>With either option enabled, Google may also receive installation identifiers and technical information such as delivery errors to run Firebase services. Turning on crash reporting does not send older reports temporarily stored on the device while reporting was off.</p>
       <p>SnipFlip does not add filenames, document contents, searches, reading history, reading positions, tabs or annotations to analytics data or diagnostic logs. Analytics does not collect the advertising identifier (IDFA) or vendor identifier (IDFV). Ad personalization is disabled.</p>
-      <p>For more information, see Google’s documentation on <a href="https://support.google.com/analytics/answer/10285841?hl=en">Analytics data collection</a> and <a href="https://firebase.google.com/support/privacy">privacy and security in Firebase</a>.</p>
+      <p>To stop sharing, turn off the relevant switch in the same settings. This does not erase data already sent. Please contact us below to request deletion. It may be impossible to identify a specific installation from your name or email address.</p>
+      <p>We require third parties to protect your data to the same standard as this policy. See Google’s documentation on <a href="https://support.google.com/analytics/answer/10285841?hl=en">Analytics data collection</a> and <a href="https://firebase.google.com/support/privacy">privacy and security in Firebase</a>.</p>
+      <p>Earlier test versions without these switches work differently. SnipFlip 1.0.0 for iOS build 5.1 does not include Firebase. Earlier test builds with Firebase but without these switches send usage data and crash reports automatically.</p>
     </section>
     <section>
       <h2>How SnipFlip stores files</h2>
@@ -50,16 +63,17 @@
     </section>
     <section>
       <h2>What you share or export</h2>
-      <p>When you copy, share or drag a cutout to another app, SnipFlip provides an image of the selected cutout. If you choose Copy with Book Title and Page, the image includes the book title and page number.</p>
+      <p>When you copy, share or drag a cutout to another app, SnipFlip provides the selected image. “Copy with Book Title and Page” includes the source in the image. Automatic cutout detection and text recognition using Apple’s Vision framework run on the device. “Copy as Text” places recognized text on the clipboard. Copying selected PDF text also puts it on the clipboard.</p>
+      <p>Depending on the format and settings, exported scrapbook PDFs, PNGs or JPEGs may include images, the scrapbook name, source titles and page numbers, notes, layout and handwriting. File names may include the scrapbook name. Check the preview and file name before sharing.</p>
       <p>You choose where to send or save a copy. <strong>Sharing or exporting a book includes the entire file.</strong> For books made from multiple images or a folder, you share the CBZ file that SnipFlip created.</p>
       <p>The file can include embedded PDF annotations, hidden sheets in spreadsheets, presenter notes in slides and files in archives that the app does not display. Images may retain details such as where a photo was taken. Check the contents before sharing.</p>
-      <p>The copy excludes cutouts, tabs, notes, handwriting and reading positions stored separately by SnipFlip. The app does not attach separate image files referenced by Markdown or HTML. The receiving app or service handles the copy under its own terms and privacy policy.</p>
+      <p>Sharing the original book excludes cutouts, tabs, notes, handwriting, highlights and reading positions stored separately by SnipFlip. The app does not attach separate image files referenced by Markdown or HTML. The receiving app or service handles the copy under its own terms and privacy policy.</p>
     </section>
     <section>
       <h2>Removing books and deleting reading data</h2>
       <p>Choosing “Remove from Library” deletes the library entry and any copy that SnipFlip imported, including images copied with the document or a CBZ created from your images. Your original files and images remain intact.</p>
-      <p>SnipFlip saves each cutout on your device as an image with the original book title and page number. Removing the book leaves its cutouts on your device. To delete a cutout, open “Saved Cutouts” from the … menu and select the trash icon.</p>
-      <p>Reading positions, display settings, tabs and any earlier notes or handwriting stay on your device so you can use them again when you reopen the same book. Choosing “Remove Tab” deletes the tab and any note attached to it.</p>
+      <p>Cutouts and their sources, scrapbook names, notes, order, layout and handwriting stay on your device when you remove a book. Deleting a scrapbook leaves its images in Saved Cutouts. Deleting a saved cutout while reading or in Saved Cutouts removes it and its associated notes from every scrapbook.</p>
+      <p>Reading positions, display settings, tabs, notes, handwriting and highlights remain after you remove a book. “Remove Tab” deletes the tab and its note. To delete a highlight, open “Select Text”, select the highlight and use the trash button.</p>
       <p>On iPhone or iPad, choose Delete App to remove local app data. Offload App keeps that data. On Mac, deleting the app alone may leave its data container in place. Manage backups and any copies you shared or exported separately wherever they are stored.</p>
     </section>
     <section>
