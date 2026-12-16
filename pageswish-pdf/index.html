@@ -3,11 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Learn how to make cutouts and place them on other books in SnipFlip, open PDFs and ebooks, share files and troubleshoot problems on iPhone, iPad and Mac.">
+  <meta name="description" content="Learn how to cut out a chart, highlight PDF text, export a scrapbook, sync books with iCloud and manage data sharing in SnipFlip. Get help opening files and contact support.">
   <title>Support · SnipFlip</title>
   <link rel="canonical" href="https://vipt.github.io/pageswish-pdf/">
   <link rel="alternate" hreflang="en" href="https://vipt.github.io/pageswish-pdf/">
   <link rel="alternate" hreflang="ja" href="https://vipt.github.io/pageswish-pdf/ja/">
+  <link rel="alternate" hreflang="de" href="https://vipt.github.io/pageswish-pdf/de/">
+  <link rel="alternate" hreflang="es" href="https://vipt.github.io/pageswish-pdf/es/">
+  <link rel="alternate" hreflang="fr" href="https://vipt.github.io/pageswish-pdf/fr/">
+  <link rel="alternate" hreflang="it" href="https://vipt.github.io/pageswish-pdf/it/">
+  <link rel="alternate" hreflang="pt" href="https://vipt.github.io/pageswish-pdf/pt/">
+  <link rel="alternate" hreflang="ko" href="https://vipt.github.io/pageswish-pdf/ko/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://vipt.github.io/pageswish-pdf/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://vipt.github.io/pageswish-pdf/zh-Hant/">
+  <link rel="alternate" hreflang="x-default" href="https://vipt.github.io/pageswish-pdf/">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -16,7 +25,20 @@
   <a class="brand" href="./"><img src="icon.png" width="40" height="40" alt="">SnipFlip</a>
   <nav>
     <a href="privacy.html">Privacy Policy</a>
-    <a lang="ja" hreflang="ja" href="ja/">日本語</a>
+    <details class="languages">
+      <summary>English</summary>
+      <div>
+          <a lang="ja" hreflang="ja" href="ja/">日本語</a>
+          <a lang="de" hreflang="de" href="de/">Deutsch</a>
+          <a lang="es" hreflang="es" href="es/">Español</a>
+          <a lang="fr" hreflang="fr" href="fr/">Français</a>
+          <a lang="it" hreflang="it" href="it/">Italiano</a>
+          <a lang="pt" hreflang="pt" href="pt/">Português</a>
+          <a lang="ko" hreflang="ko" href="ko/">한국어</a>
+          <a lang="zh-Hans" hreflang="zh-Hans" href="zh-Hans/">简体中文</a>
+          <a lang="zh-Hant" hreflang="zh-Hant" href="zh-Hant/">繁體中文</a>
+      </div>
+    </details>
   </nav>
 </header>
 <main>
@@ -26,8 +48,11 @@
     <p>To read a PDF, ebook, comic or work document, choose <strong>Add Book (+)</strong> in the library and select a file. On Mac, you can also press ⌘O or drag a file into the window.</p>
     <nav aria-label="Support topics">
       <a href="#cutouts">Cutouts</a>
+      <a href="#notes">Highlights and scrapbooks</a>
       <a href="#formats">File formats</a>
       <a href="#reading">Reading</a>
+      <a href="#icloud">iCloud Sync</a>
+      <a href="#diagnostics">Diagnostics</a>
       <a href="#troubleshooting">Troubleshooting</a>
       <a href="#sharing">Sharing and removal</a>
       <a href="#contact">Contact</a>
@@ -35,13 +60,37 @@
   </div>
   <section id="cutouts">
     <h2>How do I keep a map or diagram in view as I turn pages?</h2>
-    <p>Select the scissors and draw around the part you want to keep with your finger or Apple Pencil. On Mac, drag to draw the outline. A copy floats above the book in the shape you drew. The original page stays intact. Make more cutouts and drag them side by side to compare them.</p>
-    <p>Flick a cutout away to remove it from the screen. On Mac, drag quickly and release. Closing the book clears all cutouts from the screen.</p>
-    <p>SnipFlip automatically saves each cutout on your device. Open another book and choose <strong>… → Saved Cutouts</strong> to see the original book title and page number. Select a cutout to place it on the book you’re reading.</p>
+    <p>Select the scissors. The first time, <strong>Rectangle</strong> is selected. Drag from one corner of the area to the opposite corner. To trace an outline instead, choose <strong>Freehand</strong>. SnipFlip remembers your last choice.</p>
+    <p>In either mode, tap a figure or photo (click on Mac) to detect its edges automatically. This works best when there is space around it. If the selection misses a detail, drag to select the area yourself. The original page stays intact.</p>
+    <p>Drag cutouts side by side. Use the tray next to the scissors to hide them all, then press it again to restore their positions. To clear just one from the screen, flick it away. On Mac, drag it quickly and release.</p>
+    <p>Closing a book clears the arrangement. Each cutout stays on your device. Open any book and choose <strong>… → Saved Cutouts</strong> to place a cutout on the page.</p>
+    <details>
+      <summary>How do I return to the source or copy words from a scan?</summary>
+      <p>Touch and hold a cutout (right-click on Mac) and choose <strong>Open Source Page</strong>. If you removed the book, add the same file to your library again.</p>
+      <p>For a scan, cut out a few lines and choose <strong>Copy as Text</strong> from the cutout menu. Recognition runs on your device. Check numbers and reading order after you paste.</p>
+    </details>
     <details>
       <summary>How do I paste a cutout into Apple Notes?</summary>
       <p>Touch and hold the cutout (right-click on Mac), choose Copy, then paste it into Notes. Choose Copy with Book Title and Page to include the source at the bottom of the image. You can also copy from Saved Cutouts.</p>
       <p>Choose Share Cutout to pick a destination. If the apps are side by side, touch and hold the cutout and drag it into Notes. On Mac, drag the cutout out of the window and into Notes.</p>
+    </details>
+  </section>
+  <section id="notes">
+    <h2>PDF highlights and scrapbooks</h2>
+    <details>
+      <summary>How do I copy a passage and find it again later?</summary>
+      <p>In a PDF with selectable text, choose <strong>… → Select Text</strong>. Select a word or drag across a passage. Adjust the blue handles, then choose Copy or a yellow, green or blue highlight.</p>
+      <p>In selection mode, select a highlight again to change its color or delete it with the trash button. Search your highlighted text under Tab List → Annotations. The original PDF stays unchanged.</p>
+    </details>
+    <details>
+      <summary>How do I collect figures from different books?</summary>
+      <p>Touch and hold a cutout (right-click on Mac), choose <strong>Add to Scrapbook</strong>, then pick a scrapbook or create one. Reopen it from … → Scrapbooks.</p>
+      <p>Choose <strong>Cards</strong> to add notes, reorder figures and export a PDF. Choose <strong>Freeform</strong> to move and rotate figures, write in the margins and export PDF, PNG or JPEG. Use the share button at the top right and check the preview for sources, notes and other details before saving.</p>
+    </details>
+    <details>
+      <summary>How do I delete several cutouts?</summary>
+      <p>Choose … → Saved Cutouts → Select, pick the images and confirm the count before deleting. <strong>Deleting a saved cutout removes it and its notes from every scrapbook.</strong> Choosing Delete cutout in the reading view deletes it immediately without confirmation.</p>
+      <p>Removing an item from one scrapbook leaves the saved image intact. Use the tray if you just want to hide cutouts while reading.</p>
     </details>
   </section>
   <section id="formats">
@@ -98,6 +147,28 @@
       <p>To see the illustrated guide again, open ⓘ in the library and choose <strong>Quick Start</strong>.</p>
     </details>
   </section>
+  <section id="icloud">
+    <h2>iCloud Sync</h2>
+    <details>
+      <summary>How do I continue reading on another device?</summary>
+      <p>Sign in to iCloud with the same Apple Account on each device. In the library, open <strong>ⓘ → iCloud Sync</strong>. Select Reading positions and any other items you want, then turn on iCloud Sync. Sync is off by default.</p>
+      <p>Add the same book on each device, or turn on PDFs and book files on both to sync <strong>every book in your library</strong>. If changes don’t appear, check your connection and available iCloud storage, then choose Sync Now.</p>
+    </details>
+    <details>
+      <summary>Can parts of a document sync when file sync is off?</summary>
+      <p>Yes. Turning on <strong>Handwriting and markup</strong> syncs the text you highlight. Turning on <strong>Cutouts and notebooks</strong> syncs images, sources, notes and handwriting. Select only the items you want to sync.</p>
+    </details>
+    <details>
+      <summary>How do I stop syncing or delete data from iCloud?</summary>
+      <p>Turning off sync leaves both copies in place. Removing a book from the library keeps its iCloud copy. Deleting cutouts or annotations while syncing removes them on other devices syncing the same items.</p>
+      <p>To clear your iCloud data, first turn off sync on all devices. In your Apple Account’s iCloud storage settings, select SnipFlip. If a delete option appears, check what it covers before confirming. <a href="privacy.html#icloud">More about sync and deletion</a></p>
+    </details>
+  </section>
+  <section id="diagnostics">
+    <h2>Usage data and crash reports</h2>
+    <p>On iPhone or iPad, open <strong>ⓘ → Privacy Policy</strong> in the library. Share usage data (Firebase Analytics) and Share crash reports (Firebase Crashlytics) are both off by default. Turn either switch off on each device to stop sharing. The Mac app doesn’t use Firebase.</p>
+    <p>Turning off sharing does not delete data already sent. See <a href="privacy.html#firebase">what is sent and how long it is kept</a> or <a href="#contact">contact us</a> about deletion.</p>
+  </section>
   <section id="troubleshooting">
     <h2>Troubleshooting</h2>
     <details>
@@ -129,7 +200,7 @@
       <summary>What happens when I share or export a file?</summary>
       <p>Choose <strong>Share File</strong> from the … menu. For PDFs, choose <strong>Share PDF</strong>. On Mac, you can also share from the File menu or save a copy using <strong>Export File</strong> or <strong>Export PDF</strong>.</p>
       <p><strong>You share the entire file.</strong> This includes embedded PDF annotations, hidden sheets, presenter notes and files in archives that the app doesn’t display. Books made from images are shared as CBZ files. Photos may still contain location data. Check the contents before sharing.</p>
-      <p>Cutouts, tabs, notes, handwriting and reading positions saved separately in SnipFlip stay on your device. Separate image files referenced by Markdown or HTML aren’t attached.</p>
+      <p>The original file does not include cutouts, tabs, notes, handwriting, highlights or reading positions stored separately in SnipFlip. Separate image files referenced by Markdown or HTML aren’t attached.</p>
     </details>
     <details>
       <summary>Will removing a book delete my original files or tabs?</summary>

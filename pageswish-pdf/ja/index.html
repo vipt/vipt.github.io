@@ -3,11 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="SnipFlipでページの一部を切り抜いて別の本に載せる方法や、PDF・電子書籍の開き方、共有・削除の手順、ファイルを開けないときの対処法をご案内します。">
+  <meta name="description" content="SnipFlipで図を切り抜く、PDFの文字を選んでハイライトする、スクラップブックを作る、iCloudで同期する方法や、ファイルが開けないときの対処法をご案内します。">
   <title>サポート · SnipFlip</title>
   <link rel="canonical" href="https://vipt.github.io/pageswish-pdf/ja/">
   <link rel="alternate" hreflang="en" href="https://vipt.github.io/pageswish-pdf/">
   <link rel="alternate" hreflang="ja" href="https://vipt.github.io/pageswish-pdf/ja/">
+  <link rel="alternate" hreflang="de" href="https://vipt.github.io/pageswish-pdf/de/">
+  <link rel="alternate" hreflang="es" href="https://vipt.github.io/pageswish-pdf/es/">
+  <link rel="alternate" hreflang="fr" href="https://vipt.github.io/pageswish-pdf/fr/">
+  <link rel="alternate" hreflang="it" href="https://vipt.github.io/pageswish-pdf/it/">
+  <link rel="alternate" hreflang="pt" href="https://vipt.github.io/pageswish-pdf/pt/">
+  <link rel="alternate" hreflang="ko" href="https://vipt.github.io/pageswish-pdf/ko/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://vipt.github.io/pageswish-pdf/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://vipt.github.io/pageswish-pdf/zh-Hant/">
+  <link rel="alternate" hreflang="x-default" href="https://vipt.github.io/pageswish-pdf/">
   <link rel="icon" href="../icon.png">
   <link rel="stylesheet" href="../style.css">
 </head>
@@ -16,7 +25,20 @@
   <a class="brand" href="./"><img src="../icon.png" width="40" height="40" alt="">SnipFlip</a>
   <nav>
     <a href="privacy.html">プライバシーポリシー</a>
-    <a lang="en" hreflang="en" href="../">English</a>
+    <details class="languages">
+      <summary>日本語</summary>
+      <div>
+          <a lang="en" hreflang="en" href="../">English</a>
+          <a lang="de" hreflang="de" href="../de/">Deutsch</a>
+          <a lang="es" hreflang="es" href="../es/">Español</a>
+          <a lang="fr" hreflang="fr" href="../fr/">Français</a>
+          <a lang="it" hreflang="it" href="../it/">Italiano</a>
+          <a lang="pt" hreflang="pt" href="../pt/">Português</a>
+          <a lang="ko" hreflang="ko" href="../ko/">한국어</a>
+          <a lang="zh-Hans" hreflang="zh-Hans" href="../zh-Hans/">简体中文</a>
+          <a lang="zh-Hant" hreflang="zh-Hant" href="../zh-Hant/">繁體中文</a>
+      </div>
+    </details>
   </nav>
 </header>
 <main>
@@ -26,8 +48,11 @@
     <p>PDFや電子書籍、マンガ、仕事の資料を読むには、本棚の<strong>「本を追加」（＋）</strong>からファイルを選びます。Macでは⌘Oを押すか、ファイルをウインドウにドラッグしても開けます。</p>
     <nav aria-label="サポートの目次">
       <a href="#cutouts">切り抜き</a>
+      <a href="#notes">ハイライトとノート</a>
       <a href="#formats">対応形式</a>
       <a href="#reading">読み方</a>
+      <a href="#icloud">iCloud同期</a>
+      <a href="#diagnostics">利用状況の共有</a>
       <a href="#troubleshooting">困ったとき</a>
       <a href="#sharing">共有と削除</a>
       <a href="#contact">お問い合わせ</a>
@@ -35,13 +60,37 @@
   </div>
   <section id="cutouts">
     <h2>ページをめくっても、地図や図表を手元に残すには？</h2>
-    <p>ハサミを押して、残したい部分を指やApple Pencilで囲みます。Macではドラッグして囲みます。囲んだ形のコピーが本の上に浮かび、元のページはそのままです。何枚でも切り抜いて、ドラッグで好きな場所に並べられます。</p>
-    <p>フリックすると、その1枚を画面から外せます。Macでは素早くドラッグして離します。本を閉じると画面上の切り抜きはすべて消えます。</p>
-    <p>切り抜きは端末に自動保存されます。別の本を開いて<strong>「…」→「切り抜き一覧」</strong>から選ぶと、その本にも載せられます。一覧には元の本の名前とページ番号が表示されます。</p>
+    <p>ハサミを押します。初回は<strong>「四角形」</strong>で、切り抜きたい範囲の角から対角までドラッグします。輪郭をなぞるときは<strong>「自由形」</strong>を選びます。次回は前回選んだ形で始まります。</p>
+    <p>図や写真の周りに余白があるときは、どちらのモードでも図をタップ（Macではクリック）すると、自動で範囲を見つけて切り抜けます。うまく選べないときはドラッグで指定してください。元のページは変わりません。</p>
+    <p>切り抜きはドラッグで並べられます。ハサミの横のトレイを押すとまとめて隠れ、もう一度押すと元の位置に戻ります。1枚だけ画面から外すにはフリックします。Macでは素早くドラッグして離します。</p>
+    <p>本を閉じると画面上の配置は消えます。画像は端末に保存されるので、別の本でも<strong>「…」→「切り抜き一覧」</strong>から選んで載せられます。</p>
+    <details>
+      <summary>元のページを開いたり、画像内の文字をコピーしたりするには？</summary>
+      <p>切り抜きを長押し（Macでは右クリック）して<strong>「切り抜き元を開く」</strong>を選びます。元の本を本棚から外していた場合は、同じファイルを追加し直してください。</p>
+      <p>スキャンしたページの文字も、必要な部分を切り抜いて<strong>「テキストとしてコピー」</strong>を選ぶと、端末上で文字を認識できます。貼り付けたら、数字や読み順を確認してください。</p>
+    </details>
     <details>
       <summary>切り抜きをAppleの「メモ」に貼り付けるには？</summary>
       <p>切り抜きを長押し（Macでは右クリック）して「コピー」を選び、「メモ」でペーストします。「本の名前・ページ付きでコピー」を選ぶと、画像の下に出典が入ります。「切り抜き一覧」からもコピーできます。</p>
       <p>「切り抜きを共有」から共有先を選ぶこともできます。アプリを並べているときは、切り抜きを長押ししたまま「メモ」にドラッグします。Macではそのままウインドウの外までドラッグします。</p>
+    </details>
+  </section>
+  <section id="notes">
+    <h2>PDFのハイライトとスクラップブック</h2>
+    <details>
+      <summary>PDFの文章をコピーしたり、後で探せるようにするには？</summary>
+      <p>文字を選べるPDFで<strong>「…」→「テキストを選択」</strong>を開き、単語を押すか文字の上をドラッグします。青い丸で範囲を調整し、「コピー」または黄・緑・青の丸を押します。</p>
+      <p>選択モードでハイライトを押すと、色を変えたり、ごみ箱で削除したりできます。「付箋一覧」→「書き込み」からハイライトした本文を検索できます。元のPDFには書き込みません。</p>
+    </details>
+    <details>
+      <summary>複数の本から集めた図を1冊にまとめるには？</summary>
+      <p>切り抜きを長押し（Macでは右クリック）して<strong>「スクラップブックに追加」</strong>を選び、追加先を選ぶか新しく作ります。「…」→「スクラップブック」で開き直せます。</p>
+      <p><strong>カード形式</strong>なら図にメモを添えて並べ替え、PDFにできます。<strong>自由配置形式</strong>なら図の位置や角度を変え、余白に手書きできます。右上の共有ボタンからPDF・PNG・JPEGを選びます。出典やメモなど、書き出す内容をプレビューで確認してください。</p>
+    </details>
+    <details>
+      <summary>切り抜きをまとめて削除するには？</summary>
+      <p>「…」→「切り抜き一覧」→「選択」で画像を選び、「削除」を押して枚数を確認します。<strong>保存した切り抜きを削除すると、すべての冊子からその画像と関連メモが消えます。</strong>読書中のメニューの「切り抜きを削除」は確認なしで削除します。</p>
+      <p>冊子から外すだけなら、切り抜き一覧の画像は残ります。画面から隠すだけならトレイを使います。</p>
     </details>
   </section>
   <section id="formats">
@@ -98,6 +147,28 @@
       <p>操作の図解は、本棚の ⓘ から「はじめての操作ガイド」を選ぶと見返せます。</p>
     </details>
   </section>
+  <section id="icloud">
+    <h2>iCloud同期</h2>
+    <details>
+      <summary>他の端末で続きから読むには？</summary>
+      <p>同じApple AccountでiCloudにサインインし、各端末の本棚で<strong>ⓘ → iCloud同期</strong>を開きます。「読書位置」など、同期したい項目を選んで「iCloud同期」をオンにしてください。同期は初期設定でオフです。</p>
+      <p>各端末に同じ内容の本を追加するか、両方で「PDF・書籍ファイル本体」もオンにしてください。この項目をオンにすると、<strong>本棚の全冊</strong>が対象になります。変更が届かない場合は通信とiCloudの空き容量を確認し、「今すぐ同期」を押してください。</p>
+    </details>
+    <details>
+      <summary>本体の同期をオフにしても、本文や画像は同期されますか？</summary>
+      <p>「手書き・書き込み」にはハイライトした本文が、「切り抜き・ノート」には画像、出典、メモ、手書きが含まれます。必要な項目だけを選んでください。</p>
+    </details>
+    <details>
+      <summary>同期を止めたり、iCloudのデータを削除したりするには？</summary>
+      <p>同期をオフにしても、端末とiCloudのデータは残ります。本棚から外してもiCloudの本は消えません。同期中に切り抜きや書き込みを削除すると、同じ項目を同期している他の端末にも削除が反映されます。</p>
+      <p>iCloudのデータをまとめて削除したい場合は、まず全端末で同期をオフにします。Apple AccountのiCloudストレージ管理でSnipFlipを選び、削除項目が表示される場合は対象と範囲を確認してください。<a href="privacy.html#icloud">同期と削除の詳細</a></p>
+    </details>
+  </section>
+  <section id="diagnostics">
+    <h2>利用状況とクラッシュ報告の共有</h2>
+    <p>iPhone・iPadの本棚で<strong>ⓘ → プライバシーポリシー</strong>を開きます。「利用状況を共有」（Firebase Analytics）と「クラッシュ報告を共有」（Firebase Crashlytics）は初期設定で両方オフです。停止するには各端末で該当するスイッチをオフにします。MacではFirebaseを使いません。</p>
+    <p>オフにしても送信済みデータは消えません。<a href="privacy.html#firebase">送信内容と保持期間</a>をご確認のうえ、削除については<a href="#contact">お問い合わせ</a>ください。</p>
+  </section>
   <section id="troubleshooting">
     <h2>困ったとき</h2>
     <details>
@@ -129,7 +200,7 @@
       <summary>ファイルを共有・書き出しするには？</summary>
       <p>「…」から「ファイルを共有」を選びます。PDFでは「PDFを共有」と表示されます。Macでは「ファイル」メニューから共有するか、「ファイルを書き出す」または「PDFを書き出す」でコピーを保存できます。</p>
       <p><strong>共有されるのはファイル全体です。</strong>元のPDFの注釈、非表示のシート、発表者ノートも含まれます。圧縮ファイルは、アプリで表示できない中身もそのまま送られます。画像から作った本はCBZで共有され、画像に撮影場所などの情報が残る場合があります。送信前に内容をご確認ください。</p>
-      <p>SnipFlipが別に保存した切り抜き、付箋、メモ、手書き、読書位置は含まれません。MarkdownやHTMLが参照する別ファイルの画像も添付されません。</p>
+      <p>SnipFlipが別に保存した切り抜き、付箋、メモ、手書き、ハイライト、読書位置は含まれません。MarkdownやHTMLが参照する別ファイルの画像も添付されません。</p>
     </details>
     <details>
       <summary>本棚から外すと、元のファイルや付箋も消えますか？</summary>
